@@ -1,0 +1,40 @@
+# Core Framework
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# AI/ML Libraries
+openai
+langchain
+langchain-openai
+sentence-transformers
+chromadb
+
+# Document Processing
+pypdf2
+python-docx
+python-multipart
+beautifulsoup4
+
+# Vector Operations
+numpy
+pandas
+
+# HTTP and API
+httpx
+requests
+
+# Configuration and Environment
+python-dotenv
+
+# Logging and Monitoring
+structlog
+
+# Testing
+pytest
+pytest-asyncio
+
+# Development Tools
+jupyter
+ipykernel
